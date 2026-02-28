@@ -1,0 +1,22 @@
+Basic Cloud Architecture for Static Website
+
+Cloud Provider: AWS
+
+Components:
+
+1. S3 Bucket
+Used to store static website files like HTML, CSS, and images.
+
+2. CloudFront
+Content delivery network to distribute website globally and improve speed.
+
+3. Route 53
+DNS service to connect domain name to the website.
+
+4. IAM
+Controls access and permissions securely.
+
+Architecture Flow:
+User → Internet → CloudFront → S3 Bucket → Website loads
+
+This architecture provides scalability, high availability, and fast content delivery.
